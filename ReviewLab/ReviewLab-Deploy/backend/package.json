@@ -9,9 +9,13 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test --test-reporter=spec test/*.test.cjs"
   },
-  "keywords": ["reviewlab", "express", "nodejs"],
+  "keywords": [
+    "reviewlab",
+    "express",
+    "nodejs"
+  ],
   "author": "ReviewLab Team",
   "license": "MIT",
   "dependencies": {
