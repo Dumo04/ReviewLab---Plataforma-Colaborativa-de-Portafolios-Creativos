@@ -43,6 +43,15 @@ exports.listProjects = async (req, res, next) => {
 
 exports.getProjectDetail = async (req, res, next) => {
   try {
+    const errors = validationResult(req);
+    if (!errors.isEmpty()) {
+      return res.status(400).json({
+        status: 'error',
+        message: 'Invalid project id',
+        errors: errors.array()
+      });
+    }
+
     const { id } = req.params;
 
     const project = await ProjectModel.getById(id);
