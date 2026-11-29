@@ -64,6 +64,7 @@ export function CreateProjectPage() {
               <input
                 type="text"
                 id="title"
+                maxLength={255}
                 name="title"
                 value={formData.title}
                 onChange={handleChange}
@@ -90,6 +91,7 @@ export function CreateProjectPage() {
               <input
                 type="text"
                 id="category"
+                maxLength={100}
                 name="category"
                 value={formData.category}
                 onChange={handleChange}
@@ -102,6 +104,7 @@ export function CreateProjectPage() {
               <input
                 type="url"
                 id="image_url"
+                maxLength={500}
                 name="image_url"
                 value={formData.image_url}
                 onChange={handleChange}
