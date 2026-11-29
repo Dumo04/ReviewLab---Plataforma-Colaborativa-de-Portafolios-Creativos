@@ -1,0 +1,43 @@
+
+> reviewlab-backend@0.1.0 test
+> node --test --test-reporter=spec test/*.test.cjs
+
+▶ ReviewLab API con PostgreSQL y esquema aislado
+  ✔ Disponibilidad de la API (24.5149ms)
+  ✔ HU01 registro válido sin exponer la contraseña (82.7407ms)
+  ✔ HU01 registro duplicado (3.9397ms)
+  ✔ HU01 correo inválido (2.7419ms)
+  ✔ HU01 nombre formado por espacios (2.6786ms)
+  ✔ HU01 nombre de 256 caracteres (1.8556ms)
+  ✔ HU01 correo fuera del límite de almacenamiento (1.9122ms)
+  ✔ HU01 contraseña demasiado corta (1.7739ms)
+  ✔ HU02 credenciales incorrectas (58.6292ms)
+  ✔ HU02 inicio de sesión correcto (59.8628ms)
+  ✔ HU03 creación protegida sin sesión (1.5717ms)
+  ✔ HU03 creación con token inválido (1.3073ms)
+  ✔ HU03 título requerido (2.8135ms)
+  ✔ HU03 descripción requerida (1.6908ms)
+  ✔ HU03 título de 256 caracteres (3.1606ms)
+  ✔ HU03 categoría de 101 caracteres (1.2518ms)
+  ✔ HU03 URL de imagen de más de 500 caracteres (1.2676ms)
+  ✔ HU03 URL con protocolo distinto de HTTP o HTTPS (1.1142ms)
+  ✔ HU03 creación válida y asociación al autor (4.7935ms)
+  ✔ HU03 imagen opcional vacía (2.2416ms)
+  ✔ HU04 listado con los proyectos persistidos y su autor (1.782ms)
+  ✔ HU05 detalle del proyecto (1.621ms)
+  ✔ HU05 proyecto inexistente (1.2908ms)
+  ✔ HU05 identificador inválido abc (0.944ms)
+  ✔ HU05 identificador inválido 0 (0.7271ms)
+  ✔ HU05 identificador inválido -1 (0.7671ms)
+  ✔ HU05 identificador inválido 1.5 (0.796ms)
+  ✔ HU05 identificador inválido 1e2 (0.7273ms)
+  ✔ HU05 identificador inválido 999999999999999999999999 (0.7969ms)
+✔ ReviewLab API con PostgreSQL y esquema aislado (653.7686ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 766.3152
