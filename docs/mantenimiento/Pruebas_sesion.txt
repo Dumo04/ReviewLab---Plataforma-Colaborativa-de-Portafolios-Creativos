@@ -1,0 +1,22 @@
+
+> reviewlab-frontend@0.1.0 test
+> node --test --test-reporter=spec tests/*.test.cjs
+
+✔ conserva una sesión válida y devuelve el usuario (1.3368ms)
+✔ devuelve una sesión vacía sin lanzar errores (1.0515ms)
+✔ limpia token y usuario cuando el JSON del usuario está corrupto (0.5003ms)
+✔ limpia usuarios incompletos y valores JSON incompatibles (2.0614ms)
+✔ limpia sesiones parciales con solo token o solo usuario (0.8859ms)
+✔ limpia tokens vencidos y fechas de vencimiento inválidas (1.5775ms)
+✔ limpia tokens malformados y tokens sin algoritmo firmado (3.0824ms)
+✔ login conserva la respuesta y almacena las dos partes de la sesión (0.5669ms)
+✔ registro conserva la llamada y el resultado de la API (0.5735ms)
+✔ logout elimina el token y los datos del usuario (0.5357ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 78.8765
