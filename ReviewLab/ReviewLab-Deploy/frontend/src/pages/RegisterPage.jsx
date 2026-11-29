@@ -67,6 +67,7 @@ export function RegisterPage() {
               <input
                 type="text"
                 id="name"
+                maxLength={255}
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
@@ -80,6 +81,7 @@ export function RegisterPage() {
               <input
                 type="email"
                 id="email"
+                maxLength={255}
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
