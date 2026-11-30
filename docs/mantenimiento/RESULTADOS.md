@@ -36,7 +36,3 @@ Los archivos .env permanecen fuera del control de versiones. La intervención co
 ## Alcance de la colaboración
 
 Los commits históricos de Dumo04 y Y3CM acreditan trabajo previo sobre ReviewLab. Los nuevos cambios de MAN-A4 fueron preparados para la entrega individual de Santiago Duque Mora. Los créditos previos permanecen en el repositorio.
-
-## Uso de asistencia de inteligencia artificial
-
-Se utilizó Codex para apoyar la inspección del código, la preparación de cambios, las pruebas, las capturas y la redacción. Los commits y resultados enlazados permiten verificar las acciones realizadas. La revisión académica y la presentación corresponden al estudiante.
